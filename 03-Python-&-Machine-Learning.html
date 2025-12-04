@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intellix Soft | Python & Machine Learning Developemnt Course</title>
+    <!-- Favicon Icon  -->
+    <link rel="shortcut icon" href="/assets/favicon.png" type="image/x-icon">
+
+    <!-- font awesome -->
+    <script src="https://kit.fontawesome.com/ed6489957e.js" crossorigin="anonymous"></script>
+
+    <!-- Custom Css  -->
+    <link href="output.css" rel="stylesheet" />
+</head>
+
+<body class="bg-gray-50">
+    <!-- ✅ Responsive Sticky Header (Corrected) -->
+    <header id="header-bar" class="shadow-md sticky top-0 z-50 bg-black overflow-visible">
+  <nav class="min-h-[75px]">
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+      <!-- Logo -->
+      <a href="./index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="assets/Logo-main.png" class="h-10" alt="Bitzonic Logo" />
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <div class="flex lg:order-2">
+        <button data-collapse-toggle="navbar-cta" type="button"
+          class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg lg:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200"
+          aria-controls="navbar-cta" aria-expanded="false">
+          <span class="sr-only">Open main menu</span>
+          <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+            viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M1 1h15M1 7h15M1 13h15" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Navbar links -->
+      <div class="items-center justify-between hidden w-full lg:flex lg:w-auto lg:order-1" id="navbar-cta">
+        <ul
+          class="flex flex-col justify-center items-center font-medium p-4 lg:p-0 mt-4 border border-gray-100 rounded-lg  lg:space-x-8 rtl:space-x-reverse lg:flex-row lg:mt-0 lg:border-0 lg:bg-transparent">
+
+          <!-- Home -->
+          <li class="relative p-1">
+            <a href="./index.html"
+              class="main-nav-link block py-2 px-3 text-white rounded hover:bg-gray-700 lg:hover:bg-transparent lg:hover:text-teal-400 lg:p-0">Home</a>
+            <div
+              class="active-underline absolute bottom-0 left-0 h-[2px] w-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] transition-all duration-300 ease-in-out">
+            </div>
+          </li>
+
+          <!-- Services -->
+          <li class="relative p-1" id="services-menu-trigger">
+            <a href="./services.html"
+              class="main-nav-link flex items-center py-2 px-3 lg:p-0 text-white rounded-sm hover:text-teal-400">Services</a>
+            <div
+              class="active-underline absolute bottom-0 left-0 h-[2px] w-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] transition-all duration-300 ease-in-out">
+            </div>
+          </li>
+
+          <!-- Courses (top-level trigger) -->
+          <li class="relative p-1 group" id="courses-menu-trigger">
+            <a href="./courses.html"
+              class="main-nav-link flex items-center py-2 px-3 lg:p-0 text-white rounded-sm group-hover:text-teal-400 transition-colors duration-300">
+              Courses
+              <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </a>
+
+            <div
+              class="active-underline hidden hover:block absolute bottom-0 left-0 h-[2px] w-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] transition-all duration-300 ease-in-out group-hover:w-full">
+            </div>
+
+            <!-- Courses dropdown -->
+            <div id="courses-dropdown"
+              class="absolute left-0 top-full mt-2 w-56 rounded-md shadow-lg bg-white opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-in-out z-50">
+              <ul class="py-1 text-gray-700" role="menu" aria-label="Courses">
+                <li><a href="./01-web-development.html" class="course-link block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Web App Development</a></li>
+                <li><a href="./02-app-development.html" class="course-link block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Mobile App Development</a></li>
+                <li><a href="./03-Python-&-Machine-Learning.html" class="course-link block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Python & Machine Learning</a></li>
+                <li><a href="./04-Graphic-Designer.html" class="course-link block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Graphic Designer</a></li>
+                <li><a href="./05-Digital-Marketing.html" class="course-link block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Digital Marketing</a></li>
+                <li><a href="./06-Business-Development.html" class="course-link block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Business Development</a></li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- Our Team -->
+          <li class="relative p-1">
+            <a href="./our-team.html"
+              class="main-nav-link block py-2 px-3 text-white rounded hover:bg-gray-700 lg:hover:bg-transparent lg:hover:text-teal-400 lg:p-0">Our Team</a>
+            <div
+              class="active-underline absolute bottom-0 left-0 h-[2px] w-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] transition-all duration-300 ease-in-out">
+            </div>
+          </li>
+
+          <!-- About -->
+          <li class="relative p-1">
+            <a href="./about.html"
+              class="main-nav-link block py-2 px-3 text-white rounded hover:bg-gray-700 lg:hover:bg-transparent lg:hover:text-teal-400 lg:p-0">About</a>
+            <div
+              class="active-underline absolute bottom-0 left-0 h-[2px] w-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] transition-all duration-300 ease-in-out">
+            </div>
+          </li>
+
+          <!-- Contact -->
+          <li class="relative p-1">
+            <a href="./contact.html"
+              class="main-nav-link block py-2 px-3 text-white rounded hover:bg-gray-700 lg:hover:bg-transparent lg:hover:text-teal-400 lg:p-0">Contact</a>
+            <div
+              class="active-underline absolute bottom-0 left-0 h-[2px] w-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] transition-all duration-300 ease-in-out">
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+    <!-- STICKY ENROLL BUTTON -->
+    <a href="./contact.html"
+        class="fixed bottom-4 right-4 bg-blue-700 text-white px-5 py-3 rounded-xl shadow-lg hover:bg-blue-800 transition z-50">
+        Enroll Now
+    </a>
+
+    <main class="">
+
+        <!-- HERO SECTION -->
+        <section class="bg-white  py-20 text-center">
+            <div class="max-w-5xl mx-auto px-5">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Become a Professional Python & Machine Learning
+                    Developer</h1>
+                <p class="text-lg md:text-xl mb-6">
+                    Master Python programming and build intelligent machine learning solutions for real-world
+                    applications.
+                </p>
+                <div class="flex justify-center gap-4">
+                    <!-- Buttons -->
+                    <div class="hero-btn mt-6 flex flex-wrap gap-4">
+                        <a href="./contact.html" class="">
+                            <button
+                                class="cursor-pointer py-3 px-6 rounded-md text-black bg-[#eed025] border border-[#eed025] font-[Sora] font-semibold text-sm sm:text-base hover:text-white hover:border hover:border-white hover:bg-[#56A49E] transition ease-in-out duration-300">
+                                Enroll Now
+                            </button>
+                        </a>
+
+                        <a href="#outline" class="">
+                            <button
+                                class="cursor-pointer py-3 px-6 rounded-md text-[#FFFFFF] font-[Sora] font-semibold text-sm sm:text-base hover:bg-[#56A49E] hover:text-[#ffffff] bg-black transition ease-in-out duration-300">
+                                View Outline
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COURSE OVERVIEW -->
+        <section class="py-16 bg-gradient-to-r from-[#114a45] to-[#56A49E] text-white">
+            <div class="max-w-6xl mx-auto px-6 ">
+                <h2 class="text-3xl font-bold mb-6 text-center">Course Overview – Python & Machine Learning</h2>
+                <p class="text-white leading-relaxed text-center max-w-3xl mx-auto">
+                    At <strong>Intellix Soft</strong>, we prepare you to become a professional Python & Machine Learning
+                    developer.
+                    Learn Python programming, data analysis, and machine learning model development.
+                    This course covers fundamentals, advanced AI concepts, and practical projects to train predictive
+                    models,
+                    automate intelligent solutions, and implement AI in real-world applications.
+                </p>
+            </div>
+        </section>
+
+        <!-- WHAT YOU'LL LEARN -->
+        <section id="services" class="bg-white py-10">
+            <div class="max-w-[1440px] mx-auto px-6 md:px-12 font-[Poppins]">
+                <!-- Section Heading -->
+                <h2 class="font-bold text-3xl md:text-5xl lg:text-[63px] text-black">
+                    Our <span class="text-[#56A49E]">Python & Machine Learning</span> Services
+                </h2>
+                <p class="text-black font-light text-base md:text-lg pt-6">
+                    Master Python programming and Machine Learning with <strong>Intellix Soft</strong>. This course
+                    guides you
+                    from Python fundamentals to building AI models and analyzing real-world data projects.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 mt-12">
+                    <!-- Card 1: Python Programming -->
+                    <div
+                        class="relative group py-8 px-4 bg-black rounded-2xl overflow-hidden shadow-lg transition-all duration-500 h-[350px]">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] translate-x-[-100%] group-hover:translate-x-0 transition-transform duration-500 ease-in-out z-0">
+                        </div>
+                        <div
+                            class="relative z-10 flex flex-col gap-5 text-white group-hover:text-white transition-colors duration-500">
+                            <h5 class="text-2xl font-bold">Python Programming</h5>
+                            <p class="text-base font-light">
+                                Learn Python from scratch to advanced topics. Build a solid foundation in programming
+                                and software development.
+                            </p>
+                            <ul class="list-disc pl-5 text-sm font-light">
+                                <li>Python syntax and data structures</li>
+                                <li>Object-Oriented Programming</li>
+                                <li>File handling and exception management</li>
+                                <li>Libraries: NumPy, Pandas, Matplotlib</li>
+                                <li>Automating tasks with Python scripts</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Machine Learning -->
+                    <div
+                        class="relative group py-8 px-4 bg-black rounded-2xl overflow-hidden shadow-lg transition-all duration-500 h-[350px]">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] translate-x-[-100%] group-hover:translate-x-0 transition-transform duration-500 ease-in-out z-0">
+                        </div>
+                        <div
+                            class="relative z-10 flex flex-col gap-5 text-white group-hover:text-white transition-colors duration-500">
+                            <h5 class="text-2xl font-bold">Machine Learning</h5>
+                            <p class="text-base font-light">
+                                Master the concepts of supervised and unsupervised learning, model evaluation, and
+                                real-world applications.
+                            </p>
+                            <ul class="list-disc pl-5 text-sm font-light">
+                                <li>Data preprocessing & visualization</li>
+                                <li>Regression, Classification & Clustering</li>
+                                <li>Model evaluation metrics</li>
+                                <li>Scikit-learn and TensorFlow basics</li>
+                                <li>Deploying ML models in Python</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: AI & Data Projects -->
+                    <div
+                        class="relative group py-8 px-4 bg-black rounded-2xl overflow-hidden shadow-lg transition-all duration-500 h-[350px]">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] translate-x-[-100%] group-hover:translate-x-0 transition-transform duration-500 ease-in-out z-0">
+                        </div>
+                        <div
+                            class="relative z-10 flex flex-col gap-5 text-white group-hover:text-white transition-colors duration-500">
+                            <h5 class="text-2xl font-bold">AI & Data Projects</h5>
+                            <p class="text-base font-light">
+                                Apply your Python and ML skills to build intelligent solutions and practical AI
+                                projects.
+                            </p>
+                            <ul class="list-disc pl-5 text-sm font-light">
+                                <li>Data analysis & visualization projects</li>
+                                <li>Predictive model building</li>
+                                <li>Natural Language Processing basics</li>
+                                <li>Image recognition and computer vision projects</li>
+                                <li>End-to-end AI project deployment</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COURSE OUTLINE -->
+        <section id="outline" class="py-20 bg-gray-100">
+            <div class="max-w-6xl mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-10">Course Outline — Python & Machine Learning</h2>
+
+                <div class="space-y-8">
+
+                    <!-- Module 1 -->
+                    <div class="bg-white p-6 rounded-2xl shadow">
+                        <h3 class="text-xl font-semibold mb-2">Module 1: Introduction to Python</h3>
+                        <ul class="list-disc pl-6 text-gray-700">
+                            <li>Python installation & environment setup</li>
+                            <li>Python syntax, variables, and data types</li>
+                            <li>Conditional statements and loops</li>
+                            <li>Functions and modules</li>
+                        </ul>
+                    </div>
+
+                    <!-- Module 2 -->
+                    <div class="bg-white p-6 rounded-2xl shadow">
+                        <h3 class="text-xl font-semibold mb-2">Module 2: Advanced Python & Libraries</h3>
+                        <ul class="list-disc pl-6 text-gray-700">
+                            <li>Object-Oriented Programming (OOP) in Python</li>
+                            <li>Working with files and exceptions</li>
+                            <li>NumPy for numerical computing</li>
+                            <li>Pandas for data analysis</li>
+                            <li>Matplotlib & Seaborn for data visualization</li>
+                        </ul>
+                    </div>
+
+                    <!-- Module 3 -->
+                    <div class="bg-white p-6 rounded-2xl shadow">
+                        <h3 class="text-xl font-semibold mb-2">Module 3: Introduction to Machine Learning</h3>
+                        <ul class="list-disc pl-6 text-gray-700">
+                            <li>ML fundamentals: supervised vs unsupervised learning</li>
+                            <li>Regression and classification models</li>
+                            <li>Data preprocessing and feature engineering</li>
+                            <li>Model evaluation and validation</li>
+                        </ul>
+                    </div>
+
+                    <!-- Module 4 -->
+                    <div class="bg-white p-6 rounded-2xl shadow">
+                        <h3 class="text-xl font-semibold mb-2">Module 4: Advanced Machine Learning</h3>
+                        <ul class="list-disc pl-6 text-gray-700">
+                            <li>Clustering and dimensionality reduction</li>
+                            <li>Neural networks with TensorFlow/Keras</li>
+                            <li>Natural Language Processing (NLP) basics</li>
+                            <li>Computer vision fundamentals</li>
+                        </ul>
+                    </div>
+
+                    <!-- Module 5 -->
+                    <div class="bg-white p-6 rounded-2xl shadow">
+                        <h3 class="text-xl font-semibold mb-2">Module 5: AI & Data Projects</h3>
+                        <ul class="list-disc pl-6 text-gray-700">
+                            <li>End-to-end data science projects</li>
+                            <li>Predictive model deployment in Python</li>
+                            <li>Real-world datasets & case studies</li>
+                            <li>Portfolio-ready ML projects</li>
+                        </ul>
+                    </div>
+
+                    <!-- Module 6 -->
+                    <div class="bg-white p-6 rounded-2xl shadow">
+                        <h3 class="text-xl font-semibold mb-2">Module 6: Final Capstone Project</h3>
+                        <ul class="list-disc pl-6 text-gray-700">
+                            <li>Build and deploy a complete ML solution</li>
+                            <li>Integrate Python scripting and AI models</li>
+                            <li>Present project in portfolio and showcase skills</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- COURSE DETAILS -->
+        <section class="py-16 bg-black">
+            <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-8">
+                <div>
+                    <h2 class="text-2xl font-semibold mb-4">Course Details</h2>
+                    <ul class="space-y-2 text-white">
+                        <li><strong>Duration:</strong> 4 – 6 months</li>
+                        <li><strong>Mode:</strong> Online / On-Campus</li>
+                        <li><strong>Level:</strong> Beginner to Advanced</li>
+                        <li><strong>Projects:</strong> 5+ Real-world ML Projects</li>
+                        <li><strong>Certificate:</strong> Provided upon completion</li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="text-2xl font-semibold mb-4">Career Opportunities</h2>
+                    <ul class="space-y-2 text-white">
+                        <li>Python Developer</li>
+                        <li>Machine Learning Engineer</li>
+                        <li>Data Analyst / Scientist</li>
+                        <li>AI Specialist</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY CHOOSE INTELLIXSOFT -->
+        <section class="bg-gray-100 py-16">
+            <div class="max-w-6xl mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold mb-6">Why Choose Intellix Soft</h2>
+                <p class="text-gray-700 max-w-3xl mx-auto mb-10">
+                    Learn from AI and Python experts, work on real machine learning projects, and receive career
+                    guidance every step of the way.
+                    Gain practical experience, build confidence, and develop skills to thrive in the AI and data-driven
+                    industry.
+                </p>
+                <div class="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-8">
+
+                    <!-- Card 1 -->
+                    <div
+                        class="relative group p-6 bg-white rounded-2xl overflow-hidden shadow-lg transition-all duration-500 h-[350px]">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] translate-x-[-100%] group-hover:translate-x-0 transition-transform duration-500 ease-in-out z-0">
+                        </div>
+
+                        <div
+                            class="relative z-10 flex flex-col gap-5 text-black group-hover:text-white transition-colors duration-500">
+                            <h3 class="text-2xl font-bold">
+<i class="fas fa-brain text-xl"></i>
+ Expert Instructors</h3>
+                            <p class="text-base font-light">
+                                Learn directly from experienced Python and Machine Learning professionals. Gain deep
+                                insights into AI concepts, data preprocessing, model training, and deployment. Our
+                                instructors provide practical examples, hands-on exercises, and mentorship to ensure you
+                                understand both the theory and real-world applications.
+                            </p>
+                            <ul class="list-disc pl-5 text-sm font-light text-left">
+                                <li>Guidance on Python programming best practices</li>
+                                <li>Step-by-step ML model building & evaluation</li>
+                                <li>Real-world AI project mentorship</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div
+                        class="relative group p-6 bg-white rounded-2xl overflow-hidden shadow-lg transition-all duration-500 h-[350px]">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] translate-x-[-100%] group-hover:translate-x-0 transition-transform duration-500 ease-in-out z-0">
+                        </div>
+
+                        <div
+                            class="relative z-10 flex flex-col gap-5 text-black group-hover:text-white transition-colors duration-500">
+                            <h3 class="text-2xl font-bold">
+<i class="fas fa-briefcase text-xl"></i>
+ Practical Projects</h3>
+                            <p class="text-base font-light">
+                                Work on hands-on Python and Machine Learning projects. Gain experience in data cleaning,
+                                feature engineering, model selection, and AI deployment. These projects are designed to
+                                replicate real industry challenges, giving you a portfolio that showcases your skills to
+                                employers.
+                            </p>
+                            <ul class="list-disc pl-5 text-sm font-light text-left">
+                                <li>Data analysis with Pandas & NumPy</li>
+                                <li>Machine learning using scikit-learn & TensorFlow</li>
+                                <li>Build predictive models and AI solutions</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div
+                        class="relative group p-6 bg-white rounded-2xl overflow-hidden shadow-lg transition-all duration-500 h-[350px]">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] translate-x-[-100%] group-hover:translate-x-0 transition-transform duration-500 ease-in-out z-0">
+                        </div>
+
+                        <div
+                            class="relative z-10 flex flex-col gap-5 text-black group-hover:text-white transition-colors duration-500">
+                            <h3 class="text-2xl font-bold">
+                                <i class="fas fa-rocket text-xl"></i>
+ Career Support</h3>
+                            <p class="text-base font-light">
+                                Receive comprehensive support for launching your career in Python and AI. Get guidance
+                                on job preparation, portfolio optimization, freelancing, and interview readiness. Our
+                                career mentors help you stand out in competitive AI and data science roles.
+                            </p>
+                            <ul class="list-disc pl-5 text-sm font-light text-left">
+                                <li>Resume and portfolio reviews for AI roles</li>
+                                <li>Mock interviews & career coaching</li>
+                                <li>Insights into freelancing and AI job market</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section class="py-16 bg-gray-100">
+            <div class="max-w-6xl mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-10">Frequently Asked Questions</h2>
+
+                <div class="space-y-4">
+                    <div class="faq-item bg-white p-6 rounded-xl shadow">
+                        <h3 class="faq-question font-semibold cursor-pointer">Do I need coding experience?</h3>
+                        <p class="faq-answer text-gray-700 mt-2 hidden">
+                            No, beginners can join. Python is taught from the absolute basics, step by step.
+                        </p>
+                    </div>
+
+                    <div class="faq-item bg-white p-6 rounded-xl shadow">
+                        <h3 class="faq-question font-semibold cursor-pointer">Will I learn libraries like NumPy, Pandas,
+                            and TensorFlow?</h3>
+                        <p class="faq-answer text-gray-700 mt-2 hidden">
+                            Yes! You will learn Python, Data Science libraries, Machine Learning, and Deep Learning
+                            tools.
+                        </p>
+                    </div>
+
+                    <div class="faq-item bg-white p-6 rounded-xl shadow">
+                        <h3 class="faq-question font-semibold cursor-pointer">Do you provide real projects?</h3>
+                        <p class="faq-answer text-gray-700 mt-2 hidden">
+                            Yes, we provide real-world ML projects including prediction models, AI apps, and datasets.
+                        </p>
+                    </div>
+
+                    <div class="faq-item bg-white p-6 rounded-xl shadow">
+                        <h3 class="faq-question font-semibold cursor-pointer">Is a certificate included?</h3>
+                        <p class="faq-answer text-gray-700 mt-2 hidden">
+                            Yes, you will receive an official certificate after completing the course and projects.
+                        </p>
+                    </div>
+
+                    <div class="faq-item bg-white p-6 rounded-xl shadow">
+                        <h3 class="faq-question font-semibold cursor-pointer">Can I get a job or freelance after the
+                            course?</h3>
+                        <p class="faq-answer text-gray-700 mt-2 hidden">
+                            Absolutely! We teach portfolio creation, freelancing skills, and provide job guidance for AI
+                            careers.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer Section -->
+    <footer class="relative bg-gradient-to-r from-[#114a45] to-[#56A49E] text-white py-10 px-4 sm:px-6">
+        <!-- Overlay -->
+
+        <!-- Footer Content -->
+        <div class="relative z-10 container mx-auto flex justify-between items-start flex-wrap">
+            <!-- Company Info -->
+            <div class="mb-8 w-[320px]">
+                <div class="px-4 sm:px-6 lg:px-8">
+                    <img src="./assets/Logo-main.png" alt="IntellixSoft" class="w-60 h-20 6 mr-2 mb-3" />
+                    <p
+                        class="text-[13px] sm:text-[14px] md:text-sm lg:text-base font-normal leading-relaxed mb-4 font-sora">
+                        At IntellixSoft, we turn ideas into powerful digital realities,
+                    </p>
+                </div>
+
+                <div class="flex space-x-3 px-4 sm:px-6 lg:px-8">
+                    <a href="#"
+                        class="bg-white text-[#56A49E] hover:text-white hover:bg-[#eed025] px-2 py-1.5 rounded-full transition ease-in-out duration-300">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#"
+                        class="bg-white text-[#56A49E] hover:text-white hover:bg-[#eed025] px-2 py-1.5 rounded-full transition ease-in-out duration-300">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#"
+                        class="bg-white text-[#56A49E] hover:text-white hover:bg-[#eed025] px-2 py-1.5 rounded-full transition ease-in-out duration-300">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Services -->
+            <div class="mb-8 w-[320px]">
+                <h3 class="text-lg font-semibold mb-4">Services</h3>
+                <ul class="space-y-2 text-sm sm:text-[14.27px] font-normal leading-relaxed font-[Sora]">
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">Mobile App
+                            Development</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">Web App
+                            Development</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">UI/UX
+                            Design</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">SaaS
+                            Product
+                            Development</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">Custom
+                            Chatbot
+                            Development</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">Custom
+                            ChatGPT
+                            App
+                            Development</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">Search
+                            Engine
+                            Optimization</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">Digital
+                            Marketing</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="mb-8 w-[200px]">
+                <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                <ul class="space-y-2 text-sm sm:text-[14.27px] font-normal leading-relaxed font-[Sora]">
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">About
+                            Us</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">Services</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">Contact
+                            Us</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="mb-8 w-[320px]">
+                <h3 class="text-lg font-semibold mb-4">Get in Touch</h3>
+                <ul class="space-y-3 text-sm sm:text-[14.27px] font-normal leading-relaxed font-[Sora]">
+                    <li class="flex items-center space-x-2">
+                        <i class="fas fa-map-marker-alt text-[#eed025]"></i>
+                        <span
+                            class="hover:tracking-[1px] transition-all ease-in-out duration-300 cursor-pointer">Bahawalpur,
+                            Pakistan</span>
+                    </li>
+                    <li class="flex items-center space-x-2">
+                        <i class="fas fa-envelope text-[#eed025]"></i>
+                        <a href="mailto:officialIntellixSoft@gmail.com"
+                            class="hover:tracking-[1px] transition-all ease-in-out duration-300">officialIntellixSoft@gmail.com</a>
+                    </li>
+                    <li class="flex items-center space-x-2">
+                        <i class="fas fa-phone text-[#eed025]"></i>
+                        <a href="tel:+92314616319"
+                            class="hover:tracking-[1px] transition-all ease-in-out duration-300">+92 314 616
+                            1319</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/courses-data.js"></script>
+    <script src="./js/header.js"></script>
+
+
+</body>
+
+</html>

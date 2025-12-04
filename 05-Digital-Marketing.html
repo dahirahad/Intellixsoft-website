@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intellix Soft | Digital Marketing</title>
+    <!-- Favicon Icon  -->
+    <link rel="shortcut icon" href="/assets/favicon.png" type="image/x-icon">
+
+    <!-- font awesome -->
+    <script src="https://kit.fontawesome.com/ed6489957e.js" crossorigin="anonymous"></script>
+
+    <!-- Custom Css  -->
+    <link href="output.css" rel="stylesheet" />
+</head>
+
+<body class="bg-gray-50">
+    <!-- ✅ Responsive Sticky Header (Corrected) -->
+    <header id="header-bar" class="shadow-md sticky top-0 z-50 bg-black overflow-visible">
+  <nav class="min-h-[75px]">
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+      <!-- Logo -->
+      <a href="./index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="assets/Logo-main.png" class="h-10" alt="Bitzonic Logo" />
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <div class="flex lg:order-2">
+        <button data-collapse-toggle="navbar-cta" type="button"
+          class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg lg:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200"
+          aria-controls="navbar-cta" aria-expanded="false">
+          <span class="sr-only">Open main menu</span>
+          <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+            viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M1 1h15M1 7h15M1 13h15" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Navbar links -->
+      <div class="items-center justify-between hidden w-full lg:flex lg:w-auto lg:order-1" id="navbar-cta">
+        <ul
+          class="flex flex-col justify-center items-center font-medium p-4 lg:p-0 mt-4 border border-gray-100 rounded-lg  lg:space-x-8 rtl:space-x-reverse lg:flex-row lg:mt-0 lg:border-0 lg:bg-transparent">
+
+          <!-- Home -->
+          <li class="relative p-1">
+            <a href="./index.html"
+              class="main-nav-link block py-2 px-3 text-white rounded hover:bg-gray-700 lg:hover:bg-transparent lg:hover:text-teal-400 lg:p-0">Home</a>
+            <div
+              class="active-underline absolute bottom-0 left-0 h-[2px] w-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] transition-all duration-300 ease-in-out">
+            </div>
+          </li>
+
+          <!-- Services -->
+          <li class="relative p-1" id="services-menu-trigger">
+            <a href="./services.html"
+              class="main-nav-link flex items-center py-2 px-3 lg:p-0 text-white rounded-sm hover:text-teal-400">Services</a>
+            <div
+              class="active-underline absolute bottom-0 left-0 h-[2px] w-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] transition-all duration-300 ease-in-out">
+            </div>
+          </li>
+
+          <!-- Courses (top-level trigger) -->
+          <li class="relative p-1 group" id="courses-menu-trigger">
+            <a href="./courses.html"
+              class="main-nav-link flex items-center py-2 px-3 lg:p-0 text-white rounded-sm group-hover:text-teal-400 transition-colors duration-300">
+              Courses
+              <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </a>
+
+            <div
+              class="active-underline hidden hover:block absolute bottom-0 left-0 h-[2px] w-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] transition-all duration-300 ease-in-out group-hover:w-full">
+            </div>
+
+            <!-- Courses dropdown -->
+            <div id="courses-dropdown"
+              class="absolute left-0 top-full mt-2 w-56 rounded-md shadow-lg bg-white opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-in-out z-50">
+              <ul class="py-1 text-gray-700" role="menu" aria-label="Courses">
+                <li><a href="./01-web-development.html" class="course-link block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Web App Development</a></li>
+                <li><a href="./02-app-development.html" class="course-link block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Mobile App Development</a></li>
+                <li><a href="./03-Python-&-Machine-Learning.html" class="course-link block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Python & Machine Learning</a></li>
+                <li><a href="./04-Graphic-Designer.html" class="course-link block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Graphic Designer</a></li>
+                <li><a href="./05-Digital-Marketing.html" class="course-link block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Digital Marketing</a></li>
+                <li><a href="./06-Business-Development.html" class="course-link block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Business Development</a></li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- Our Team -->
+          <li class="relative p-1">
+            <a href="./our-team.html"
+              class="main-nav-link block py-2 px-3 text-white rounded hover:bg-gray-700 lg:hover:bg-transparent lg:hover:text-teal-400 lg:p-0">Our Team</a>
+            <div
+              class="active-underline absolute bottom-0 left-0 h-[2px] w-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] transition-all duration-300 ease-in-out">
+            </div>
+          </li>
+
+          <!-- About -->
+          <li class="relative p-1">
+            <a href="./about.html"
+              class="main-nav-link block py-2 px-3 text-white rounded hover:bg-gray-700 lg:hover:bg-transparent lg:hover:text-teal-400 lg:p-0">About</a>
+            <div
+              class="active-underline absolute bottom-0 left-0 h-[2px] w-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] transition-all duration-300 ease-in-out">
+            </div>
+          </li>
+
+          <!-- Contact -->
+          <li class="relative p-1">
+            <a href="./contact.html"
+              class="main-nav-link block py-2 px-3 text-white rounded hover:bg-gray-700 lg:hover:bg-transparent lg:hover:text-teal-400 lg:p-0">Contact</a>
+            <div
+              class="active-underline absolute bottom-0 left-0 h-[2px] w-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] transition-all duration-300 ease-in-out">
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+    <!-- STICKY ENROLL BUTTON -->
+    <a href="./contact.html"
+        class="fixed bottom-4 right-4 bg-blue-700 text-white px-5 py-3 rounded-xl shadow-lg hover:bg-blue-800 transition z-50">
+        Enroll Now
+    </a>
+
+    <main class="">
+
+        <!-- HERO SECTION -->
+        <section class="bg-white py-20 text-center">
+            <div class="max-w-5xl mx-auto px-5">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Become a Professional Digital Marketing Expert</h1>
+                <p class="text-lg md:text-xl mb-6">
+                    Learn cutting-edge digital marketing strategies, grow online brands, and master tools used by top
+                    marketers worldwide.
+                </p>
+                <div class="flex justify-center gap-4">
+                    <div class="hero-btn mt-6 flex flex-wrap gap-4">
+                        <a href="./contact.html" class="">
+                            <button
+                                class="cursor-pointer py-3 px-6 rounded-md text-black bg-[#eed025] border border-[#eed025] font-[Sora] font-semibold text-sm sm:text-base hover:text-white hover:border hover:border-white hover:bg-[#56A49E] transition ease-in-out duration-300">
+                                Enroll Now
+                            </button>
+                        </a>
+
+                        <a href="#outline" class="">
+                            <button
+                                class="cursor-pointer py-3 px-6 rounded-md text-[#FFFFFF] font-[Sora] font-semibold text-sm sm:text-base hover:bg-[#56A49E] hover:text-[#ffffff] bg-black transition ease-in-out duration-300">
+                                View Outline
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COURSE OVERVIEW -->
+        <section class="py-16 bg-gradient-to-r from-[#114a45] to-[#56A49E] text-white">
+            <div class="max-w-6xl mx-auto px-6 ">
+                <h2 class="text-3xl font-bold mb-6 text-center">Course Overview</h2>
+                <p class="text-white leading-relaxed text-center max-w-3xl mx-auto">
+                    The <strong>Digital Marketing Expert</strong> course equips you with essential skills in SEO, social
+                    media marketing, paid ads, email marketing, and analytics. Learn to create campaigns, grow
+                    audiences, and measure ROI using real-world projects.
+                </p>
+            </div>
+        </section>
+
+        <!-- WHAT YOU'LL LEARN -->
+        <section id="services" class="bg-white py-10">
+            <div class="max-w-[1440px] mx-auto px-6 md:px-12 font-[Poppins]">
+                <h2 class="font-bold text-3xl md:text-5xl lg:text-[63px] text-black">
+                    Our <span class="text-[#56A49E]">Services</span>
+                </h2>
+                <p class="text-black font-light text-base md:text-lg pt-6">
+                    We deliver practical, result-oriented digital marketing strategies. From SEO to social media
+                    campaigns, our team teaches you to grow brands, generate leads, and boost sales.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 mt-12">
+                    <!-- Card 1: SEO -->
+                    <div
+                        class="relative group py-8 px-4 bg-black rounded-2xl overflow-hidden shadow-lg transition-all duration-500 h-[350px]">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] translate-x-[-100%] group-hover:translate-x-0 transition-transform duration-500 ease-in-out z-0">
+                        </div>
+                        <div
+                            class="relative z-10 flex flex-col gap-5 text-white group-hover:text-white transition-colors duration-500">
+                            <h5 class="text-2xl font-bold">Search Engine Optimization (SEO)</h5>
+                            <p class="text-base font-light">
+                                Learn how to optimize websites to rank higher on search engines. Understand keyword
+                                research, on-page and off-page SEO, and technical SEO to drive organic traffic.
+                            </p>
+                            <ul class="list-disc pl-5 text-sm font-light">
+                                <li>Keyword research & optimization</li>
+                                <li>On-page & off-page SEO strategies</li>
+                                <li>Technical SEO & website audits</li>
+                                <li>Link building & content strategy</li>
+                                <li>SEO performance tracking with analytics</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Social Media Marketing -->
+                    <div
+                        class="relative group py-8 px-4 bg-black rounded-2xl overflow-hidden shadow-lg transition-all duration-500 h-[350px]">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] translate-x-[-100%] group-hover:translate-x-0 transition-transform duration-500 ease-in-out z-0">
+                        </div>
+                        <div
+                            class="relative z-10 flex flex-col gap-5 text-white group-hover:text-white transition-colors duration-500">
+                            <h5 class="text-2xl font-bold">Social Media Marketing</h5>
+                            <p class="text-base font-light">
+                                Master the art of engaging audiences on platforms like Facebook, Instagram, LinkedIn,
+                                and TikTok. Learn content creation, campaign management, and analytics.
+                            </p>
+                            <ul class="list-disc pl-5 text-sm font-light">
+                                <li>Social media strategy & planning</li>
+                                <li>Content creation & scheduling</li>
+                                <li>Paid advertising campaigns</li>
+                                <li>Engagement & community management</li>
+                                <li>Performance tracking & reporting</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Paid Ads & Analytics -->
+                    <div
+                        class="relative group py-8 px-4 bg-black rounded-2xl overflow-hidden shadow-lg transition-all duration-500 h-[350px]">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-[#145B55] to-[#56A49E] translate-x-[-100%] group-hover:translate-x-0 transition-transform duration-500 ease-in-out z-0">
+                        </div>
+                        <div
+                            class="relative z-10 flex flex-col gap-5 text-white group-hover:text-white transition-colors duration-500">
+                            <h5 class="text-2xl font-bold">Paid Ads & Analytics</h5>
+                            <p class="text-base font-light">
+                                Learn how to run successful paid campaigns on Google Ads and social media platforms.
+                                Measure results, optimize budgets, and improve ROI using analytics tools.
+                            </p>
+                            <ul class="list-disc pl-5 text-sm font-light">
+                                <li>Google Ads & Facebook Ads campaigns</li>
+                                <li>Audience targeting & retargeting</li>
+                                <li>Conversion tracking & optimization</li>
+                                <li>Data-driven marketing insights</li>
+                                <li>Reporting & ROI analysis</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COURSE OUTLINE -->
+        <section id="outline" class="py-20 bg-gray-100">
+            <div class="max-w-6xl mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-10">Course Outline</h2>
+
+                <div class="space-y-8">
+                    <!-- Module 1: Digital Marketing Basics -->
+                    <div class="bg-white p-6 rounded-2xl shadow">
+                        <h3 class="text-xl font-semibold mb-2">Module 1: Introduction to Digital Marketing</h3>
+                        <ul class="list-disc pl-6 text-gray-700 mb-2">
+                            <li>Digital marketing landscape & opportunities</li>
+                            <li>Understanding marketing channels (SEO, SEM, SMM, Email)</li>
+                            <li>Essential tools & software overview</li>
+                        </ul>
+                        <p class="text-gray-500"><strong>Tools:</strong> Google Analytics, Canva, SEMrush, Hootsuite</p>
+                    </div>
+
+                    <!-- Module 2: SEO & Content Marketing -->
+                    <div class="bg-white p-6 rounded-2xl shadow">
+                        <h3 class="text-xl font-semibold mb-2">Module 2: SEO & Content Marketing</h3>
+                        <ul class="list-disc pl-6 text-gray-700 mb-2">
+                            <li>Keyword research & content planning</li>
+                            <li>On-page and off-page SEO techniques</li>
+                            <li>Creating high-quality content for blogs & websites</li>
+                            <li>Mini project: SEO-optimized blog post</li>
+                        </ul>
+                        <p class="text-gray-500"><strong>Tools:</strong> Google Search Console, Yoast SEO, SEMrush</p>
+                    </div>
+
+                    <!-- Module 3: Social Media Marketing -->
+                    <div class="bg-white p-6 rounded-2xl shadow">
+                        <h3 class="text-xl font-semibold mb-2">Module 3: Social Media Marketing</h3>
+                        <ul class="list-disc pl-6 text-gray-700 mb-2">
+                            <li>Planning campaigns for social media platforms</li>
+                            <li>Content creation, scheduling & management</li>
+                            <li>Paid advertising and performance optimization</li>
+                            <li>Mini project: Social media campaign for a brand</li>
+                        </ul>
+                        <p class="text-gray-500"><strong>Tools:</strong> Canva, Meta Business Suite, Buffer, Hootsuite
+                        </p>
+                    </div>
+
+                    <!-- Module 4: Paid Ads & Analytics -->
+                    <div class="bg-white p-6 rounded-2xl shadow">
+                        <h3 class="text-xl font-semibold mb-2">Module 4: Paid Ads & Analytics</h3>
+                        <ul class="list-disc pl-6 text-gray-700 mb-2">
+                            <li>Running Google Ads & social media ads</li>
+                            <li>Tracking conversions & performance metrics</li>
+                            <li>Optimizing campaigns for ROI</li>
+                            <li>Mini project: Paid ad campaign analysis</li>
+                        </ul>
+                        <p class="text-gray-500"><strong>Tools:</strong> Google Ads, Meta Ads Manager, Google Analytics
+                        </p>
+                    </div>
+
+                    <!-- Module 5: Email Marketing & Automation -->
+                    <div class="bg-white p-6 rounded-2xl shadow">
+                        <h3 class="text-xl font-semibold mb-2">Module 5: Email Marketing & Automation</h3>
+                        <ul class="list-disc pl-6 text-gray-700 mb-2">
+                            <li>Creating effective email campaigns</li>
+                            <li>Automation workflows for lead nurturing</li>
+                            <li>Segmentation and personalization strategies</li>
+                        </ul>
+                        <p class="text-gray-500"><strong>Tools:</strong> Mailchimp, HubSpot, ActiveCampaign</p>
+                    </div>
+
+                    <!-- Module 6: Final Project & Certification -->
+                    <div class="bg-white p-6 rounded-2xl shadow">
+                        <h3 class="text-xl font-semibold mb-2">Module 6: Final Project & Certification</h3>
+                        <ul class="list-disc pl-6 text-gray-700 mb-2">
+                            <li>Create a full-scale digital marketing campaign for a real or simulated brand</li>
+                            <li>Analyze performance & present results</li>
+                            <li>Certificate of completion</li>
+                        </ul>
+                        <p class="text-gray-500"><strong>Tools:</strong> All tools learned in the course</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section class="py-16 bg-gray-100">
+            <div class="max-w-6xl mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-10">Frequently Asked Questions</h2>
+                <div class="space-y-4">
+                    <div class="faq-item bg-white p-6 rounded-xl shadow">
+                        <h3 class="faq-question font-semibold cursor-pointer">Do I need prior experience?</h3>
+                        <p class="faq-answer text-gray-700 mt-2 hidden">
+                            No prior experience is required. This course is suitable for beginners and progresses to
+                            advanced digital marketing strategies.
+                        </p>
+                    </div>
+                    <div class="faq-item bg-white p-6 rounded-xl shadow">
+                        <h3 class="faq-question font-semibold cursor-pointer">What is the course duration?</h3>
+                        <p class="faq-answer text-gray-700 mt-2 hidden">
+                            Duration ranges from 3 to 6 months depending on the modules you choose and your learning
+                            pace.
+                        </p>
+                    </div>
+                    <div class="faq-item bg-white p-6 rounded-xl shadow">
+                        <h3 class="faq-question font-semibold cursor-pointer">Is there a certificate?</h3>
+                        <p class="faq-answer text-gray-700 mt-2 hidden">
+                            Yes, you will receive a professional certificate in Digital Marketing upon successful
+                            completion.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="relative bg-gradient-to-r from-[#114a45] to-[#56A49E] text-white py-10 px-4 sm:px-6">
+        <!-- Overlay -->
+
+        <!-- Footer Content -->
+        <div class="relative z-10 container mx-auto flex justify-between items-start flex-wrap">
+            <!-- Company Info -->
+            <div class="mb-8 w-[320px]">
+                <div class="px-4 sm:px-6 lg:px-8">
+                    <img src="./assets/Logo-main.png" alt="IntellixSoft" class="w-60 h-20 6 mr-2 mb-3" />
+                    <p
+                        class="text-[13px] sm:text-[14px] md:text-sm lg:text-base font-normal leading-relaxed mb-4 font-sora">
+                        At IntellixSoft, we turn ideas into powerful digital realities,
+                    </p>
+                </div>
+
+                <div class="flex space-x-3 px-4 sm:px-6 lg:px-8">
+                    <a href="#"
+                        class="bg-white text-[#56A49E] hover:text-white hover:bg-[#eed025] px-2 py-1.5 rounded-full transition ease-in-out duration-300">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#"
+                        class="bg-white text-[#56A49E] hover:text-white hover:bg-[#eed025] px-2 py-1.5 rounded-full transition ease-in-out duration-300">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#"
+                        class="bg-white text-[#56A49E] hover:text-white hover:bg-[#eed025] px-2 py-1.5 rounded-full transition ease-in-out duration-300">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Services -->
+            <div class="mb-8 w-[320px]">
+                <h3 class="text-lg font-semibold mb-4">Services</h3>
+                <ul class="space-y-2 text-sm sm:text-[14.27px] font-normal leading-relaxed font-[Sora]">
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">Mobile App
+                            Development</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">Web App
+                            Development</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">UI/UX
+                            Design</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">SaaS
+                            Product
+                            Development</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">Custom
+                            Chatbot
+                            Development</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">Custom
+                            ChatGPT
+                            App
+                            Development</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">Search
+                            Engine
+                            Optimization</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">Digital
+                            Marketing</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="mb-8 w-[200px]">
+                <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                <ul class="space-y-2 text-sm sm:text-[14.27px] font-normal leading-relaxed font-[Sora]">
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">About
+                            Us</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">Services</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-angle-right text-[#eed025]"></i>
+                        <a href="#" class="hover:tracking-[1px] transition-all ease-in-out duration-300">Contact
+                            Us</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="mb-8 w-[320px]">
+                <h3 class="text-lg font-semibold mb-4">Get in Touch</h3>
+                <ul class="space-y-3 text-sm sm:text-[14.27px] font-normal leading-relaxed font-[Sora]">
+                    <li class="flex items-center space-x-2">
+                        <i class="fas fa-map-marker-alt text-[#eed025]"></i>
+                        <span
+                            class="hover:tracking-[1px] transition-all ease-in-out duration-300 cursor-pointer">Bahawalpur,
+                            Pakistan</span>
+                    </li>
+                    <li class="flex items-center space-x-2">
+                        <i class="fas fa-envelope text-[#eed025]"></i>
+                        <a href="mailto:officialIntellixSoft@gmail.com"
+                            class="hover:tracking-[1px] transition-all ease-in-out duration-300">officialIntellixSoft@gmail.com</a>
+                    </li>
+                    <li class="flex items-center space-x-2">
+                        <i class="fas fa-phone text-[#eed025]"></i>
+                        <a href="tel:+92314616319"
+                            class="hover:tracking-[1px] transition-all ease-in-out duration-300">+92 314 616
+                            1319</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/courses-data.js"></script>
+    <script src="./js/header.js"></script>
+
+</body>
+
+</html>
